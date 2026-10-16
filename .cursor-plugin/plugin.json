@@ -1,0 +1,23 @@
+{
+  "name": "osintverse",
+  "displayName": "OSINTverse",
+  "version": "1.0.0",
+  "description": "Run OSINT lookups (email, username, phone, domain, IP, crypto) from Cursor's agent through the OSINTverse MCP server. Quotes before every paid search, prepaid credits with daily caps, and a free sandbox to start.",
+  "author": {
+    "name": "OSINTverse",
+    "email": "hi@osintverse.com"
+  },
+  "homepage": "https://osintverse.com/agents",
+  "repository": "https://github.com/OSINTVerseHQ/osintverse-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "osint",
+    "investigations",
+    "mcp",
+    "threat-intelligence",
+    "due-diligence",
+    "security"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
